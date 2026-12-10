@@ -2,7 +2,7 @@
 title: "Gốc rễ của sự trì hoãn"
 description: "Vì sao có người trì hoãn, có người không? Làm thế nào để không bị trì hoãn"
 pubDate: 2026-12-10
-tags: ["realization"]
+tags: ["mindset"]
 ---
 
 Gốc rễ của trì hoãn là việc phải đưa ra quyết định.
