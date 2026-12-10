@@ -6,4 +6,7 @@ import react from '@astrojs/react';
 export default defineConfig({
   site: 'https://devlogex.github.io',
   integrations: [react()],
+  redirects: {
+    '/': '/blog',
+  },
 });
