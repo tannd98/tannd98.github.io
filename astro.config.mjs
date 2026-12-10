@@ -4,7 +4,7 @@ import react from '@astrojs/react';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://devlogex.github.io',
+  site: 'https://tannd98.github.io',
   integrations: [react()],
   redirects: {
     '/blog': '/',
